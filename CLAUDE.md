@@ -19,6 +19,13 @@ member who gives a talk, from students to volunteers to faculty.
 Give HamSCI talks and posters a common, recognizable design that is easy to use in PowerPoint or
 LaTeX, with the instructions and house style needed to use it well.
 
+## Related Repositories
+- **`HamSCI/logos_and_branding`** (`~/hamsci/logos_and_branding`): the source of every HamSCI,
+  partner and funder logo, the logo usage guidelines, and the HamSCI report style.
+  `oral/beamer/hamsci_logos.png` and `hamsci_banner.png` here are copies of its
+  `composites/hamsci_partner_strip.png` and `hamsci/hamsci_banner.png`. Take logos from there; when
+  one changes there, open the matching pull request here, and the reverse.
+
 ## Standing Rules
 
 These two are binding on every HamSCI project and are imported here so they load into context

@@ -14,6 +14,15 @@ posters, see [`poster/README.md`](poster/README.md).
 
 ![The example talk built with the Beamer theme](oral/example/preview.png)
 
+## Logos and report style
+
+The logos in these templates (`oral/beamer/hamsci_logos.png`, the partner strip, and
+`hamsci_banner.png`) are copies from
+[`HamSCI/logos_and_branding`](https://github.com/HamSCI/logos_and_branding), which keeps every HamSCI,
+partner and funder logo with its usage rules. Take new logos from there, and when the strip or a
+HamSCI logo changes there, update the copies here in a matching pull request. That repository also
+holds `hamsci-report.sty`, the HamSCI style for written reports.
+
 ## Contributing
 
 Every change goes through a pull request; a maintainer reviews and merges it. When you change
