@@ -83,3 +83,11 @@ command produces this format and appends it in the right order.
 - **Nature of Contribution**: Code generation, documentation.
 - **Human Review Status**: Pending review (checked in LibreOffice on two posters; not yet in PowerPoint).
 - **Git Hash**: b3cfc99 (branch poster-44in-finished-posters)
+
+## [2026-12-22 14:26 UTC]
+- **Tool**: Claude (Anthropic), claude-opus-5-5
+- **Session Purpose**: Point this repository at the new HamSCI/logos_and_branding, the source of the logos used here, and ask that the two be kept in step.
+- **Sections/Files Affected**: `README.md` (Logos and report style), `CLAUDE.md` (Related Repositories).
+- **Nature of Contribution**: Documentation.
+- **Human Review Status**: Pending review
+- **Git Hash**: 71c97b9 (branch link-logos-and-branding)
